@@ -210,6 +210,14 @@ pub fn invokeCallable(rt: *Runtime, env: *Env, f: Value, args: []const Value, lo
         const fn_ptr = f.asBuiltinFn(dispatch.BuiltinFn);
         return fn_ptr(rt, env, args, loc);
     }
+    // PERF: native transducer closures call the next stage without an eval
+    // frame or method selection. User callables keep the existing invoke path [refs: O-111].
+    // Checked before `resolveFixedArity`: a native closure has no bytecode
+    // methods, so the resolved path below would misread its variadic stub.
+    if (f.tag() == .fn_val) {
+        if (f.decodePtr(*const tree_walk.Function).native_call) |call|
+            return call(rt, env, f, args, loc, .wrap);
+    }
     // PERF: a `.fn_val` whose method is known skips `treeWalkCall`'s prologue
     // (consult-env save/set/restore, `updateTopFrame`, the `calleeFrame` switch,
     // the callee-tag switch and `selectMethod`'s scan) while reproducing its
@@ -288,6 +296,9 @@ pub const ResolvedCallee = struct {
 pub fn resolveFixedArity(f: Value, arity: usize) ?ResolvedCallee {
     if (f.tag() != .fn_val) return null;
     const fp = f.decodePtr(*const tree_walk.Function);
+    // A native closure (O-111 transducer stage) has no method body to bind:
+    // its variadic slot is an arity stub, so it must keep `native_call`.
+    if (fp.native_call != null) return null;
     const mp = tree_walk.selectMethod(fp, arity) orelse return null;
     if (mp.has_rest and arity != mp.arity) return null; // needs the rest-pack
     return .{ .f = fp, .m = mp };

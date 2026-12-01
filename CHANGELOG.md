@@ -9,6 +9,10 @@ first stable `1.0.0` tag; pre-1.0 `alpha` / `rc` tags may still change surfaces.
 
 ### Changed
 
+- Run the `map`, `filter`, `remove` and `take` transducer stages as native
+  reducing functions, including stages composed with `comp` or user-written
+  transducers. Preserve init, completion, early termination, lazy `apply`
+  tails and per-reduction `take` state. Lazy collection arities are unchanged.
 - GC allocation records use 16 rather than 24 bytes on 64-bit hosts, reducing
   the allocation side table and its copying traffic without changing the
   collector or its trigger policy. Retained-heap churn used about 17 MiB less
