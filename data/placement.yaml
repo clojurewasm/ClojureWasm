@@ -24,8 +24,8 @@
 schema_version: "2.0"
 summary:
   namespaces_required: 36
-  total: 1472
-  zig: 438
+  total: 1476
+  zig: 442
   clj: 808
   value: 220
   unbound: 6
@@ -96,6 +96,7 @@ vars:
   "cljw.internal/__extend-type!": { impl: zig, flags: "-" }
   "cljw.internal/__extends?": { impl: zig, flags: "-" }
   "cljw.internal/__filter-lazy": { impl: zig, flags: "-" }
+  "cljw.internal/__filter-xform": { impl: zig, flags: "-" }
   "cljw.internal/__future-call": { impl: zig, flags: "-" }
   "cljw.internal/__get-method": { impl: zig, flags: "-" }
   "cljw.internal/__in-reader": { impl: zig, flags: "-" }
@@ -112,6 +113,7 @@ vars:
   "cljw.internal/__map->record": { impl: zig, flags: "-" }
   "cljw.internal/__map-lazy": { impl: zig, flags: "-" }
   "cljw.internal/__map-step": { impl: zig, flags: "-" }
+  "cljw.internal/__map-xform": { impl: zig, flags: "-" }
   "cljw.internal/__methods": { impl: zig, flags: "-" }
   "cljw.internal/__native-type": { impl: zig, flags: "-" }
   "cljw.internal/__open-input-stream": { impl: zig, flags: "-" }
@@ -127,6 +129,7 @@ vars:
   "cljw.internal/__reduce-kv-vector": { impl: zig, flags: "-" }
   "cljw.internal/__reify!": { impl: zig, flags: "-" }
   "cljw.internal/__remove-method!": { impl: zig, flags: "-" }
+  "cljw.internal/__remove-xform": { impl: zig, flags: "-" }
   "cljw.internal/__resolve": { impl: zig, flags: "-" }
   "cljw.internal/__run-in-transaction": { impl: zig, flags: "-" }
   "cljw.internal/__satisfies?": { impl: zig, flags: "-" }
@@ -142,6 +145,7 @@ vars:
   "cljw.internal/__subvec": { impl: zig, flags: "-" }
   "cljw.internal/__subvec-fast": { impl: zig, flags: "-" }
   "cljw.internal/__take-lazy": { impl: zig, flags: "-" }
+  "cljw.internal/__take-xform": { impl: zig, flags: "-" }
   "cljw.internal/__unsupported-host-ref": { impl: zig, flags: "-" }
   "cljw.internal/__update-in": { impl: zig, flags: "-" }
   "cljw.internal/__vector-pop": { impl: zig, flags: "-" }
