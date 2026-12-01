@@ -18,6 +18,12 @@ first stable `1.0.0` tag; pre-1.0 `alpha` / `rc` tags may still change surfaces.
   collector or its trigger policy. Retained-heap churn used about 17 MiB less
   peak RSS in repeated A/B measurements. Throughput remains above babashka;
   see `bench/vs_bb/gc_records.md` for the partial result and regression checks.
+- The VM flattens a call into a variadic fn when the call supplies exactly the
+  required arity (the shape `comp` produces), and `reduce` over a range or a
+  vector resolves a fixed-arity reducing fn once instead of per element.
+  `transduce` runs 4.7% fewer instructions and `reduce (map ...)` 1.9% fewer;
+  no `bench/vs_bb` workload got more than 0.4% slower. Raw samples are in
+  `bench/vs_bb/reduce_vm_step.yaml`.
 
 ## [1.15.8] - 2026-11-11
 
