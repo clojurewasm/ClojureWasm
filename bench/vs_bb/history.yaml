@@ -99,3 +99,255 @@
     transduce:
       cljw: {inproc_ms: 3446, wall_ms: 3469, rss_kb: 18784}
       bb: {inproc_ms: 340, wall_ms: 374, rss_kb: 113948}
+- date: "2026-12-01T12:39:36Z"
+  commit: "6c91f001"
+  host: "Linux x86_64"
+  ci: false
+  load: "38.69"
+  runs: 5
+  wall_source: min-of-n
+  versions:
+    cljw: "ClojureWasm v1.15.8 (ReleaseSafe, wasm)"
+    bb: "babashka v1.13.224"
+  startup_ms:
+    cljw: 22
+    bb: 13
+  geomean_inproc: {cljw_over_bb: 1.95, cljw_over_jvm: -}
+  workloads:
+    arrays:
+      cljw: {inproc_ms: 530, wall_ms: 571, rss_kb: 33920, instructions: 4298803045}
+      bb: {inproc_ms: 355, wall_ms: 381, rss_kb: 92772, instructions: 2378665664}
+    dot_loop_nth:
+      cljw: {inproc_ms: 543, wall_ms: 565, rss_kb: 14016, instructions: 5704849551}
+      bb: {inproc_ms: 478, wall_ms: 502, rss_kb: 84320, instructions: 4997029181}
+    fib_recursive:
+      cljw: {inproc_ms: 400, wall_ms: 428, rss_kb: 14400, instructions: 2450420495}
+      bb: {inproc_ms: 287, wall_ms: 309, rss_kb: 78592, instructions: 3758959654}
+    fn_call:
+      cljw: {inproc_ms: 668, wall_ms: 689, rss_kb: 14080, instructions: 11061433032}
+      bb: {inproc_ms: 567, wall_ms: 587, rss_kb: 84480, instructions: 759283462}
+    gc_churn:
+      cljw: {inproc_ms: 758, wall_ms: 846, rss_kb: 164560, instructions: 4690567466}
+      bb: {inproc_ms: 649, wall_ms: 682, rss_kb: 157096, instructions: 6507089313}
+    into_collections:
+      cljw: {inproc_ms: 2621, wall_ms: 2693, rss_kb: 107732, instructions: 15895937553}
+      bb: {inproc_ms: 438, wall_ms: 476, rss_kb: 108580, instructions: 3530197389}
+    into_map_only:
+      cljw: {inproc_ms: 238, wall_ms: 277, rss_kb: 54320, instructions: 434797527}
+      bb: {inproc_ms: 117, wall_ms: 145, rss_kb: 78580, instructions: 617254259}
+    into_transient_checks:
+      cljw: {inproc_ms: null, wall_ms: 38, rss_kb: 14736, instructions: 299426978}
+      bb: {error: ERR1}
+    json_roundtrip:
+      cljw: {inproc_ms: 291, wall_ms: 327, rss_kb: 35960, instructions: 2651225003}
+      bb: {inproc_ms: 377, wall_ms: 426, rss_kb: 89308, instructions: 3987642777}
+    lazy_chain:
+      cljw: {inproc_ms: 1303, wall_ms: 1382, rss_kb: 118736, instructions: 8117393861}
+      bb: {inproc_ms: 791, wall_ms: 861, rss_kb: 174704, instructions: 3686030525}
+    numeric_doubles:
+      cljw: {inproc_ms: 855, wall_ms: 924, rss_kb: 14256, instructions: 8421615998}
+      bb: {inproc_ms: 753, wall_ms: 793, rss_kb: 84596, instructions: 6719646487}
+    protocol_dispatch:
+      cljw: {inproc_ms: 771, wall_ms: 805, rss_kb: 14580, instructions: 8952981895}
+      bb: {inproc_ms: 366, wall_ms: 390, rss_kb: 84656, instructions: 4496836524}
+    reduce_map:
+      cljw: {inproc_ms: 5326, wall_ms: 5459, rss_kb: 123000, instructions: 33350124271}
+      bb: {inproc_ms: 621, wall_ms: 666, rss_kb: 139736, instructions: 5799249331}
+    string_ops:
+      cljw: {inproc_ms: 665, wall_ms: 728, rss_kb: 103480, instructions: 5544767247}
+      bb: {inproc_ms: 377, wall_ms: 404, rss_kb: 85104, instructions: 3945933029}
+    transduce:
+      cljw: {inproc_ms: 3016, wall_ms: 3048, rss_kb: 18548, instructions: 25162849717}
+      bb: {inproc_ms: 490, wall_ms: 527, rss_kb: 85004, instructions: 4500390337}
+    vector_assoc:
+      cljw: {inproc_ms: 938, wall_ms: 1030, rss_kb: 180144, instructions: 3844917019}
+      bb: {inproc_ms: 469, wall_ms: 503, rss_kb: 139248, instructions: 3197693777}
+- date: "2026-12-01T12:49:16Z"
+  commit: "6c91f001"
+  host: "Linux x86_64"
+  ci: false
+  load: "45.16"
+  runs: 5
+  wall_source: min-of-n
+  versions:
+    cljw: "ClojureWasm v1.15.8 (ReleaseSafe, wasm)"
+    bb: "babashka v1.13.224"
+  startup_ms:
+    cljw: 33
+    bb: 37
+  geomean_inproc: {cljw_over_bb: 1.73, cljw_over_jvm: -}
+  workloads:
+    arrays:
+      cljw: {inproc_ms: 673, wall_ms: 735, rss_kb: 34308, instructions: 2667806890}
+      bb: {inproc_ms: 728, wall_ms: 865, rss_kb: 122660, instructions: 14754087}
+    dot_loop_nth:
+      cljw: {inproc_ms: 828, wall_ms: 934, rss_kb: 14580, instructions: 5669735802}
+      bb: {inproc_ms: 803, wall_ms: 926, rss_kb: 87992, instructions: 6636}
+    fib_recursive:
+      cljw: {inproc_ms: 759, wall_ms: 860, rss_kb: 14468, instructions: 3697677803}
+      bb: {inproc_ms: 677, wall_ms: 726, rss_kb: 78632, instructions: 442321430}
+    fn_call:
+      cljw: {inproc_ms: 938, wall_ms: 981, rss_kb: 14580, instructions: 8812134196}
+      bb: {inproc_ms: 659, wall_ms: 771, rss_kb: 84504, instructions: 9555887029}
+    gc_churn:
+      cljw: {inproc_ms: 1112, wall_ms: 1262, rss_kb: 165004, instructions: 8446984914}
+      bb: {inproc_ms: 1020, wall_ms: 1128, rss_kb: 164812, instructions: 5971427482}
+    into_collections:
+      cljw: {inproc_ms: 3398, wall_ms: 3554, rss_kb: 109560, instructions: 16338519407}
+      bb: {inproc_ms: 636, wall_ms: 733, rss_kb: 110364, instructions: 6622107265}
+    into_map_only:
+      cljw: {inproc_ms: 365, wall_ms: 427, rss_kb: 54472, instructions: 1920560306}
+      bb: {inproc_ms: 193, wall_ms: 235, rss_kb: 78836, instructions: 9282030}
+    into_transient_checks:
+      cljw: {inproc_ms: null, wall_ms: 69, rss_kb: 14736, instructions: 162309532}
+      bb: {error: ERR1}
+    json_roundtrip:
+      cljw: {inproc_ms: 327, wall_ms: 372, rss_kb: 39828, instructions: 2836156684}
+      bb: {inproc_ms: 428, wall_ms: 497, rss_kb: 96116, instructions: 4568774441}
+    lazy_chain:
+      cljw: {inproc_ms: 1326, wall_ms: 1448, rss_kb: 118384, instructions: 8359306449}
+      bb: {inproc_ms: 806, wall_ms: 861, rss_kb: 174800, instructions: 4062225080}
+    numeric_doubles:
+      cljw: {inproc_ms: 620, wall_ms: 659, rss_kb: 14404, instructions: 4923731016}
+      bb: {inproc_ms: 527, wall_ms: 581, rss_kb: 84592, instructions: 8095315114}
+    protocol_dispatch:
+      cljw: {inproc_ms: 705, wall_ms: 767, rss_kb: 14644, instructions: 9480419871}
+      bb: {inproc_ms: 487, wall_ms: 533, rss_kb: 84784, instructions: 346186515}
+    reduce_map:
+      cljw: {inproc_ms: 4361, wall_ms: 4566, rss_kb: 123372, instructions: 29981116013}
+      bb: {inproc_ms: 684, wall_ms: 753, rss_kb: 146816, instructions: 5872730746}
+    string_ops:
+      cljw: {inproc_ms: 711, wall_ms: 761, rss_kb: 103744, instructions: 4872546661}
+      bb: {inproc_ms: 463, wall_ms: 529, rss_kb: 85144, instructions: 4262094472}
+    transduce:
+      cljw: {inproc_ms: 3569, wall_ms: 3602, rss_kb: 18524, instructions: 33171529363}
+      bb: {inproc_ms: 586, wall_ms: 635, rss_kb: 97612, instructions: 4300047451}
+    vector_assoc:
+      cljw: {inproc_ms: 1114, wall_ms: 1199, rss_kb: 186192, instructions: 3595850964}
+      bb: {inproc_ms: 633, wall_ms: 680, rss_kb: 140216, instructions: 2618535382}
+- date: "2026-12-01T12:44:15Z"
+  commit: "f8faf0e7"
+  host: "Linux x86_64"
+  ci: false
+  load: "67.66"
+  runs: 5
+  wall_source: min-of-n
+  versions:
+    cljw: "ClojureWasm v1.15.8 (ReleaseSafe, wasm)"
+    bb: "babashka v1.13.224"
+  startup_ms:
+    cljw: 32
+    bb: 17
+  geomean_inproc: {cljw_over_bb: 1.87, cljw_over_jvm: -}
+  workloads:
+    arrays:
+      cljw: {inproc_ms: 502, wall_ms: 545, rss_kb: 33808, instructions: 4806698710}
+      bb: {inproc_ms: 388, wall_ms: 415, rss_kb: 109484, instructions: 3322532630}
+    dot_loop_nth:
+      cljw: {inproc_ms: 663, wall_ms: 703, rss_kb: 14484, instructions: 6090143063}
+      bb: {inproc_ms: 615, wall_ms: 665, rss_kb: 84176, instructions: 7744037806}
+    fib_recursive:
+      cljw: {inproc_ms: 541, wall_ms: 570, rss_kb: 14288, instructions: 4304157427}
+      bb: {inproc_ms: 415, wall_ms: 463, rss_kb: 78384, instructions: 3064158706}
+    fn_call:
+      cljw: {inproc_ms: 834, wall_ms: 897, rss_kb: 14228, instructions: 1934131988}
+      bb: {inproc_ms: 572, wall_ms: 618, rss_kb: 84496, instructions: 4853326955}
+    gc_churn:
+      cljw: {inproc_ms: 912, wall_ms: 1003, rss_kb: 164452, instructions: 5252985966}
+      bb: {inproc_ms: 637, wall_ms: 672, rss_kb: 158720, instructions: 5948012135}
+    into_collections:
+      cljw: {inproc_ms: 3331, wall_ms: 3447, rss_kb: 109508, instructions: 15034746093}
+      bb: {inproc_ms: 524, wall_ms: 563, rss_kb: 110212, instructions: 4074123049}
+    into_map_only:
+      cljw: {inproc_ms: 298, wall_ms: 364, rss_kb: 54336, instructions: 1570180672}
+      bb: {inproc_ms: 124, wall_ms: 168, rss_kb: 78404, instructions: 1114868404}
+    into_transient_checks:
+      cljw: {inproc_ms: null, wall_ms: 62, rss_kb: 15140, instructions: 137493430}
+      bb: {error: ERR1}
+    json_roundtrip:
+      cljw: {inproc_ms: 418, wall_ms: 495, rss_kb: 39168, instructions: 2695315}
+      bb: {inproc_ms: 518, wall_ms: 563, rss_kb: 93528, instructions: 3981225014}
+    lazy_chain:
+      cljw: {inproc_ms: 1664, wall_ms: 1773, rss_kb: 118416, instructions: 6682664288}
+      bb: {inproc_ms: 816, wall_ms: 867, rss_kb: 174408, instructions: 4006795161}
+    numeric_doubles:
+      cljw: {inproc_ms: 911, wall_ms: 945, rss_kb: 14596, instructions: 8840667134}
+      bb: {inproc_ms: 754, wall_ms: 818, rss_kb: 84616, instructions: 6063899644}
+    protocol_dispatch:
+      cljw: {inproc_ms: 893, wall_ms: 975, rss_kb: 14596, instructions: 7556777656}
+      bb: {inproc_ms: 475, wall_ms: 518, rss_kb: 85000, instructions: 4646855482}
+    reduce_map:
+      cljw: {inproc_ms: 5939, wall_ms: 6073, rss_kb: 123416, instructions: 29564898978}
+      bb: {inproc_ms: 715, wall_ms: 762, rss_kb: 161552, instructions: 6101617874}
+    string_ops:
+      cljw: {inproc_ms: 664, wall_ms: 754, rss_kb: 103180, instructions: 4814532926}
+      bb: {inproc_ms: 449, wall_ms: 490, rss_kb: 85116, instructions: 3308279556}
+    transduce:
+      cljw: {inproc_ms: 1803, wall_ms: 1857, rss_kb: 18704, instructions: 13659843548}
+      bb: {inproc_ms: 635, wall_ms: 700, rss_kb: 85260, instructions: 4756686810}
+    vector_assoc:
+      cljw: {inproc_ms: 1194, wall_ms: 1284, rss_kb: 182704, instructions: 3138311062}
+      bb: {inproc_ms: 736, wall_ms: 1018, rss_kb: 144452, instructions: 2223040072}
+- date: "2026-12-01T12:53:10Z"
+  commit: "f8faf0e7"
+  host: "Linux x86_64"
+  ci: false
+  load: "38.81"
+  runs: 5
+  wall_source: min-of-n
+  versions:
+    cljw: "ClojureWasm v1.15.8 (ReleaseSafe, wasm)"
+    bb: "babashka v1.13.224"
+  startup_ms:
+    cljw: 23
+    bb: 17
+  geomean_inproc: {cljw_over_bb: 1.78, cljw_over_jvm: -}
+  workloads:
+    arrays:
+      cljw: {inproc_ms: 535, wall_ms: 585, rss_kb: 50500, instructions: 4632615069}
+      bb: {inproc_ms: 417, wall_ms: 452, rss_kb: 88432, instructions: 1218276777}
+    dot_loop_nth:
+      cljw: {inproc_ms: 605, wall_ms: 643, rss_kb: 14228, instructions: 5982839503}
+      bb: {inproc_ms: 485, wall_ms: 530, rss_kb: 84696, instructions: 4655015774}
+    fib_recursive:
+      cljw: {inproc_ms: 432, wall_ms: 468, rss_kb: 14288, instructions: 4068694163}
+      bb: {inproc_ms: 401, wall_ms: 438, rss_kb: 78456, instructions: 3102920402}
+    fn_call:
+      cljw: {inproc_ms: 690, wall_ms: 718, rss_kb: 14096, instructions: 8138078205}
+      bb: {inproc_ms: 571, wall_ms: 606, rss_kb: 84032, instructions: 6568398358}
+    gc_churn:
+      cljw: {inproc_ms: 895, wall_ms: 1025, rss_kb: 164824, instructions: 4205255423}
+      bb: {inproc_ms: 762, wall_ms: 803, rss_kb: 159572, instructions: 5607011946}
+    into_collections:
+      cljw: {inproc_ms: 2626, wall_ms: 2692, rss_kb: 108404, instructions: 16965973538}
+      bb: {inproc_ms: 472, wall_ms: 525, rss_kb: 110048, instructions: 3940891363}
+    into_map_only:
+      cljw: {inproc_ms: 299, wall_ms: 362, rss_kb: 54568, instructions: 1873129787}
+      bb: {inproc_ms: 119, wall_ms: 152, rss_kb: 78844, instructions: 605879199}
+    into_transient_checks:
+      cljw: {inproc_ms: null, wall_ms: 44, rss_kb: 15008, instructions: <not counted>}
+      bb: {error: ERR1}
+    json_roundtrip:
+      cljw: {inproc_ms: 337, wall_ms: 397, rss_kb: 38620, instructions: 2999622958}
+      bb: {inproc_ms: 408, wall_ms: 455, rss_kb: 93868, instructions: 2288803196}
+    lazy_chain:
+      cljw: {inproc_ms: 1401, wall_ms: 1487, rss_kb: 118640, instructions: 8107771170}
+      bb: {inproc_ms: 606, wall_ms: 651, rss_kb: 174692, instructions: 4235074141}
+    numeric_doubles:
+      cljw: {inproc_ms: 879, wall_ms: 909, rss_kb: 14272, instructions: 8364056793}
+      bb: {inproc_ms: 765, wall_ms: 802, rss_kb: 84748, instructions: 7886762033}
+    protocol_dispatch:
+      cljw: {inproc_ms: 810, wall_ms: 866, rss_kb: 14596, instructions: 8376376920}
+      bb: {inproc_ms: 612, wall_ms: 665, rss_kb: 84960, instructions: 4239225690}
+    reduce_map:
+      cljw: {inproc_ms: 5248, wall_ms: 5362, rss_kb: 122976, instructions: 30570485427}
+      bb: {inproc_ms: 780, wall_ms: 836, rss_kb: 160340, instructions: 6175001035}
+    string_ops:
+      cljw: {inproc_ms: 830, wall_ms: 946, rss_kb: 104068, instructions: 4276927610}
+      bb: {inproc_ms: 494, wall_ms: 530, rss_kb: 85040, instructions: 693363151}
+    transduce:
+      cljw: {inproc_ms: 1359, wall_ms: 1423, rss_kb: 18312, instructions: 12146437770}
+      bb: {inproc_ms: 460, wall_ms: 514, rss_kb: 85200, instructions: 3296739022}
+    vector_assoc:
+      cljw: {inproc_ms: 1176, wall_ms: 1252, rss_kb: 187056, instructions: 3155018187}
+      bb: {inproc_ms: 697, wall_ms: 752, rss_kb: 139392, instructions: 3513023810}
