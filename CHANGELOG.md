@@ -7,6 +7,8 @@ first stable `1.0.0` tag; pre-1.0 `alpha` / `rc` tags may still change surfaces.
 
 ## [Unreleased]
 
+## [1.15.9] - 2026-12-01
+
 ### Changed
 
 - Run the `map`, `filter`, `remove` and `take` transducer stages as native
